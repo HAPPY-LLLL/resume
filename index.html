@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="李明远 - 数字化实习生个人简历" />
+    <title>李明远 | 数字化实习生</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20260820-18" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <div class="ambient ambient-one" aria-hidden="true"></div>
+      <div class="ambient ambient-two" aria-hidden="true"></div>
+      <header class="site-header" data-site-header>
+        <span class="resume-badge" aria-label="个人简历" data-i18n="resumeBadge">个人简历<span class="resume-badge-icon" aria-hidden="true"></span></span>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航"><span></span><span></span></button>
+        <nav class="site-nav" id="site-nav" aria-label="主要导航">
+          <a href="#about" data-i18n="navAbout">概览</a><a href="#strengths" data-i18n="navStrengths">能力</a><a href="#projects" data-i18n="navProjects">项目</a><a href="#campus" data-i18n="navCampus">实践</a><a href="#education" data-i18n="navEducation">教育</a>
+        </nav>
+        <div class="language-picker"><span class="language-label" data-i18n="languageLabel">语言</span><div class="language-control"><select class="language-select" aria-label="选择语言"><option value="zh">简体中文</option><option value="en">English</option></select><span class="language-chevron" aria-hidden="true">⌄</span></div></div>
+      </header>
+
+      <main id="top">
+        <section class="hero section-pad" id="about" aria-labelledby="hero-title">
+          <div class="hero-grid" aria-hidden="true"></div>
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-bind="profile.availability">应聘数字化实习生 - EM</span></p>
+            <h1 id="hero-title"><span data-bind="profile.name">李明远</span><br /><em data-bind="profile.role">数字化实习生 - E&#8201;M</em></h1>
+            <p class="value-proposition" data-i18n="proposition">把复杂业务，变成清晰、可验证的数字化交付。</p>
+            <p class="hero-summary" data-bind="profile.summary">软件工程硕士在读，研究方向为人工智能应用；具备业务系统测试、前端开发、文档交付与 AI 工具辅助能力。</p>
+            <div class="hero-actions"><a class="button button-primary" href="#projects"><span data-i18n="viewProjects">查看项目</span> <i aria-hidden="true">↓</i></a><a class="button button-secondary" href="#contact"><span data-i18n="contactMe">联系我</span> <i aria-hidden="true">↗</i></a></div>
+          </div>
+          <aside class="hero-console" aria-label="个人概览">
+            <div class="console-avatar"><img src="profile-photo.jpeg" alt="李明远" /><span class="avatar-ring" aria-hidden="true"></span></div>
+            <div class="console-name"><span data-bind="profile.name">李明远</span><small data-bind="profile.roleShort">数字化实习生 - EM</small></div>
+            <p class="console-note" data-bind="profile.note">聚焦 AI 工具、系统测试、前端开发与文档交付。</p>
+            <dl class="quick-facts"><div><dt data-i18n="factEducation">学历</dt><dd data-bind="profile.educationLevel">硕士在读</dd></div><div><dt data-i18n="factAvailability">到岗</dt><dd data-bind="profile.availabilityShort">8 月 25 日后</dd></div><div><dt data-i18n="factInternship">实习</dt><dd data-bind="profile.internshipDuration">3 个月</dd></div></dl>
+          </aside>
+          <a class="scroll-cue" href="#outcomes"><span data-i18n="scrollText">向下探索</span><i aria-hidden="true">↓</i></a>
+        </section>
+
+        <section class="outcomes section-pad" id="outcomes" aria-labelledby="outcomes-title">
+          <div class="section-intro compact-intro"><p class="section-label"><span class="section-icon icon-outcomes" aria-hidden="true"></span><span class="sr-only" data-i18n="srOutcomes">成果</span></p><h2 id="outcomes-title" data-i18n="outcomesTitle">关键成果</h2><p data-i18n="outcomesIntro">在项目与校园实践中，把工作拆成动作，也把成果留下来。</p></div>
+          <div class="outcome-grid" data-metrics-list></div>
+        </section>
+
+        <section class="capabilities section-pad" id="strengths" aria-labelledby="strengths-title">
+          <div class="section-intro"><p class="section-label"><span class="section-icon icon-capabilities" aria-hidden="true"></span><span class="sr-only" data-i18n="srCapabilities">数字化能力</span></p><h2 id="strengths-title" data-i18n="strengthsTitle">数字化能力</h2><p data-bind="profile.strengthIntro">具备 AI 工具、系统测试、文档处理与前端开发基础。</p></div>
+          <div class="capability-grid" data-strength-list></div>
+        </section>
+
+        <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
+          <div class="section-heading-row"><div class="section-intro"><p class="section-label"><span class="section-icon icon-projects" aria-hidden="true"></span><span class="sr-only" data-i18n="srProjects">项目经历</span></p><h2 id="projects-title" data-i18n="projectsTitle">项目经历</h2><p data-i18n="projectsIntro">从研究报告到业务系统，关注自己的具体贡献与交付结果。</p></div></div>
+          <div class="project-timeline" data-project-list></div>
+        </section>
+
+        <section class="campus section-pad" id="campus" aria-labelledby="campus-title">
+          <div class="section-heading-row"><div class="section-intro"><p class="section-label"><span class="section-icon icon-campus" aria-hidden="true"></span><span class="sr-only" data-i18n="srCampus">校园实践</span></p><h2 id="campus-title" data-i18n="campusTitle">校园实践</h2><p data-i18n="campusIntro">在班级事务与社团活动中积累流程优化、协作与组织经验。</p></div><span class="section-side-note" data-i18n="campusSide">责任 · 协作 · 优化</span></div>
+          <div class="resume-timeline" data-campus-list></div>
+        </section>
+
+        <section class="education section-pad" id="education" aria-labelledby="education-title">
+          <div class="section-heading-row"><div class="section-intro"><p class="section-label"><span class="section-icon icon-education" aria-hidden="true"></span><span class="sr-only" data-i18n="srEducation">教育背景</span></p><h2 id="education-title" data-i18n="educationTitle">教育背景</h2><p data-i18n="educationIntro">软件工程专业背景，研究方向为人工智能应用。</p></div><span class="section-side-note" data-i18n="educationSide">学习 · 研究 · 应用</span></div>
+          <div class="resume-timeline" data-education-list></div>
+        </section>
+
+        <section class="contact-section section-pad" id="contact" aria-labelledby="contact-title">
+          <div class="contact-glow" aria-hidden="true"></div><div class="contact-copy"><p class="section-label"><span class="section-icon icon-contact" aria-hidden="true"></span><span class="sr-only" data-i18n="srContact">联系方式</span></p><h2 id="contact-title" data-i18n="contactTitle">期待与您沟通。</h2></div>
+          <div class="contact-aside"><div class="contact-field"><span data-i18n="emailLabel">电子邮箱</span><span class="contact-link" data-bind="profile.email">lmy19375179136@163.com</span></div><div class="contact-field"><span data-i18n="phoneLabel">联系方式</span><span class="contact-phone" data-bind="profile.phone">19375179136</span></div></div>
+        </section>
+      </main>
+      <footer class="site-footer"><span>© <span data-current-year>2026</span> <span data-bind="profile.name">李明远</span></span><span class="footer-note" data-i18n="footerNote">数字化实习生 - EM · 个人简历</span><a href="#top" data-i18n="backToTop">回到顶部 ↑</a></footer>
+    </div>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+    <script src="script.js?v=20260820-13"></script>
+  </body>
+</html>

@@ -265,12 +265,28 @@ h2 { margin-bottom: 15px; color: var(--text); font-size: clamp(38px, 5.5vw, 67px
   .contact-section { grid-template-columns: 1fr; gap: 52px; align-items: start; }
 }
 
-@media (max-width: 580px) {
+@media (max-width: 680px) {
+  body { padding-right: env(safe-area-inset-right); padding-left: env(safe-area-inset-left); }
+  .site-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 42px 88px;
+    gap: 8px;
+  }
+  .resume-badge { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .menu-toggle { width: 42px; min-width: 42px; margin-left: 0; padding: 10px; }
+  .language-picker { min-width: 0; padding-left: 0; border-left: 0; }
+  .language-label { display: none; }
+  .language-control, .language-select { width: 100%; min-width: 0; }
+  .language-select { padding-right: 25px; }
+  .language-chevron { right: 8px; }
   .hero { padding-top: 78px; gap: 53px; }
-  h1 { font-size: clamp(54px, 16vw, 84px); }
-  h1 em { font-size: .78em; }
+  h1 { font-size: 3.25rem; letter-spacing: -.065em; }
+  h1 em { max-width: 100%; font-size: .6em; white-space: normal; overflow-wrap: anywhere; }
   .value-proposition { font-size: 19px; white-space: normal; }
   .console-note { white-space: normal; }
+  .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
+  .hero-actions .button { min-width: 0; justify-content: space-between; gap: 8px; padding: 0 13px; }
+  .hero-actions .button span { font-size: 16px; }
   .hero-console { padding: 21px 19px 18px; }
   .console-avatar { width: 106px; height: 106px; font-size: 35px; }
   .outcomes, .capabilities, .projects, .education, .campus { padding-top: 82px; padding-bottom: 82px; }
@@ -289,6 +305,14 @@ h2 { margin-bottom: 15px; color: var(--text); font-size: clamp(38px, 5.5vw, 67px
   .project-title { font-size: 22px; }
   .site-footer { align-items: flex-start; flex-direction: column; padding-top: 24px; padding-bottom: 24px; }
   .footer-note { order: 3; }
+}
+
+@media (max-width: 359px) {
+  :root { --gutter: 16px; }
+  .site-header { grid-template-columns: minmax(0, 1fr) 42px 82px; gap: 6px; }
+  .resume-badge { padding-right: 8px; padding-left: 8px; gap: 6px; font-size: 11px; }
+  h1 { font-size: 3rem; }
+  .hero-actions { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media print {
